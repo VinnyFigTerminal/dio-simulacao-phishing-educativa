@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Simulação educativa — interface de login</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><strong>SIMULAÇÃO EDUCATIVA</strong><span>Sem vínculo com o Facebook ou a Meta • Nenhuma senha é coletada</span></header>
+<main>
+<section class="intro" aria-labelledby="brand">
+<p class="eyebrow">LABORATÓRIO DE CONSCIENTIZAÇÃO</p>
+<h1 id="brand">facebook<span>maquete de estudo</span></h1>
+<p class="lead">Uma aparência familiar não comprova que uma página é confiável.</p>
+<p>Observe esta representação de uma tela de login. Os campos estão bloqueados e contêm apenas dados fictícios.</p>
+<div class="note"><strong>Antes de entrar em qualquer conta</strong><p>Confira o endereço completo e acesse o serviço pelo aplicativo ou por um favorito conhecido.</p></div>
+</section>
+<section class="demo" aria-labelledby="demo-title">
+<div class="card">
+<p class="badge">DEMONSTRAÇÃO • SEM AUTENTICAÇÃO</p>
+<h2 id="demo-title">Exemplo de tela de acesso</h2>
+<label for="email">E-mail fictício</label>
+<input id="email" type="text" value="aluno@example.invalid" disabled autocomplete="off">
+<label for="password">Senha fictícia — campo bloqueado</label>
+<input id="password" type="password" value="EXEMPLO-SEM-VALOR" disabled autocomplete="off">
+<button id="simulate" type="button" aria-controls="result" aria-expanded="false">Simular entrada</button>
+<p class="caption">Não digite dados reais. Esta página não possui formulário de envio.</p>
+<div id="result" role="status" hidden><strong>Simulação concluída.</strong><p>Nenhum dado foi enviado ou armazenado. Em uma página fraudulenta, um formulário pode transmitir o que foi digitado a terceiros. A semelhança visual não garante autenticidade.</p></div>
+<noscript><p>O JavaScript está desativado. A demonstração permanece estática, sem coleta de dados.</p></noscript>
+</div>
+<p class="under-card">Material didático independente. Não é uma página oficial.</p>
+</section>
+<section class="learning" aria-label="Pontos de atenção">
+<article><h2>Verifique o domínio</h2><p>Nome, logotipo e cores podem ser imitados. Observe o endereço completo antes de informar dados.</p></article>
+<article><h2>Desconfie da urgência</h2><p>Mensagens sobre bloqueio imediato podem pressionar você a agir sem conferir a origem.</p></article>
+<article><h2>Proteja o acesso</h2><p>Use senhas exclusivas e autenticação adicional. Um cadeado sozinho não comprova a legitimidade de um site.</p></article>
+</section>
+</main>
+<footer>Projeto de estudo • Execução local • Sem servidor, rastreamento ou persistência</footer>
+</body>
+</html>

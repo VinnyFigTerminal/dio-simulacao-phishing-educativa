@@ -1,4 +1,4 @@
-# Simulação educativa de phishing — interface inspirada no Facebook
+# Simulação educativa de phishing / interface inspirada no Facebook
 
 Laboratório local de conscientização elaborado como **adaptação** do desafio de phishing da DIO. A interface demonstra como uma aparência familiar pode influenciar a confiança do usuário, sem coletar credenciais.
 
